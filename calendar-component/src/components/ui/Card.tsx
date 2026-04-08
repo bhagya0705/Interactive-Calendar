@@ -4,9 +4,10 @@ interface CardProps {
   children: React.ReactNode;
   className?: string;
   shadow?: "sm" | "md" | "lg" | "xl";
+  style?: React.CSSProperties;
 }
 
-export default function Card({ children, className = "", shadow = "lg" }: CardProps) {
+export default function Card({ children, className = "", shadow = "lg", style }: CardProps) {
   const shadows = {
     sm: "shadow-sm",
     md: "shadow-md",
@@ -17,6 +18,7 @@ export default function Card({ children, className = "", shadow = "lg" }: CardPr
   return (
     <div
       className={`rounded-xl bg-white dark:bg-gray-800 ${shadows[shadow]} ${className}`}
+      style={style}
     >
       {children}
     </div>

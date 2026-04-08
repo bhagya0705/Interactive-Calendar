@@ -55,7 +55,7 @@ export default function NotesList({ notes, onDelete, onEdit }: NotesListProps) {
               <div className="flex gap-1">
                 <Button
                   variant="ghost"
-                  size="xl"
+                  size="sm"
                   onClick={() => onEdit(note)}
                   className="h-8 w-8 p-0"
                   aria-label="Edit note"
