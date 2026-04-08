@@ -71,7 +71,7 @@ export default function NotesList({ notes, onDelete, onEdit }: NotesListProps) {
                 </Button>
                 <Button
                   variant="ghost"
-                  size="xl"
+                  size="sm"
                   onClick={() => onDelete(note.id)}
                   className="h-8 w-8 p-0 text-red-600 hover:bg-red-50 dark:text-red-400 dark:hover:bg-red-900/20"
                   aria-label="Delete note"
